@@ -7,6 +7,7 @@ Measures user satisfaction and attitude toward the value of the product.
 
 ### Key Metrics:
 **Net Promotor Score (NPS):** How likely or users are to recommend the app to other people, measured on a scale of 1-10.
+
 **Goal Completion Rate:** The user simply completing the goals that they've set out using the program and the number of goals that they complete, collected per user per week.
 
 ### Metrics Collection:
