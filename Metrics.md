@@ -1,1 +1,4 @@
-Dummy text 
+# Metrics Documentation
+
+## Purpose
+This serves
