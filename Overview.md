@@ -1,8 +1,8 @@
-## What is i-speak?
+## What is ispeak?
 
-**Project name:** i-speak
+**Project name:** ispeak
 
-**Goal:** i-speak aims to help users stay consistent with their workouts by providing personalized, AI-powered voice motivation. The app allows users to select a voice persona they admire such as an athlete, coach, or celebrity and receive tailored encouragement based on their personal fitness goals.
+**Goal:** ispeak aims to help users stay consistent with their workouts by providing personalized, AI-powered voice motivation. The app allows users to select a voice persona they admire such as an athlete, coach, or celebrity and receive tailored encouragement based on their personal fitness goals.
 
 **Objectives:** The objective of ispeak is to increase workout completion rates and help users build long term fitness habits by making motivation personal, engaging, and accessible.
 
