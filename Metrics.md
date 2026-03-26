@@ -15,6 +15,7 @@ Measures user satisfaction and attitude toward the value of the product.
 
 **Goal Completion Rate:** will be a number stored into a variable in Firebase which the team has access to. We take the number of goals completed, divided by 7 since we calculate it per week.
 
+## Engagement
 
 
 
