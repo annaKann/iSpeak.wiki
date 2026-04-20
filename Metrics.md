@@ -17,5 +17,27 @@ Measures user satisfaction and attitude toward the value of the product.
 
 ## Engagement
 
+### Key Metrics:
+
+**Average session duration:** The amount of time on average that the user spends making a workout.
+
+### Metrics Collection:
+
+**Average Session Duration:** Session Duration will be actively tracked in Firebase for each user as this metric will be calculated testing periods.
+
+## Adoption
+
+### Key Metrics:
+
+**Net Promotor Score (NPS):** How likely or users are to recommend the app to other people, measured on a scale of 1-10.
+
+**Number of Registered Users:** 
+
+### Metrics Collection:
+
+** 
+
+
+
 
 
