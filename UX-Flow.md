@@ -8,7 +8,7 @@
 
 The iSpeak user experience begins with a Login/Signup screen where users can authenticate or create an account. New users are guided through an onboarding flow to set up their profile, including display name, personal goal, target date, and reward. After onboarding, users land on the Home screen where they can select a voice persona, choose an intensity mode, and start a workout.
 
-![iSpeak Wireframes](PASTE_YOUR_IMAGE_URL_HERE)
+<img width="916" height="341" alt="Image" src="https://github.com/user-attachments/assets/88ba8b6e-a5da-4a0e-8881-2d4b16f23853" />
 
 ---
 
