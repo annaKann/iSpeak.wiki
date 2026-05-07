@@ -8,7 +8,7 @@ This document describes the architecture of the iSpeak app, showing the interact
 
 ## Architecture Diagram
 
-![Architecture Diagram](INSERT_YOUR_DIAGRAM_IMAGE_URL_HERE)
+<img width="1536" height="1024" alt="Image" src="https://github.com/user-attachments/assets/2784db1f-c007-4c89-8bba-2bf881545ec8" />
 
 ---
 
