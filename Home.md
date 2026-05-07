@@ -1,6 +1,6 @@
 # iSpeak
 
-![iSpeak Logo](INSERT_LOGO_URL_HERE)
+<img width="320" height="320" alt="Image" src="https://github.com/user-attachments/assets/47bb6648-abc1-41e0-a053-8460fb3824d5" />
 
 **Your Choice. Your Voice.**
 
