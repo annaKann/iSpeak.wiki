@@ -25,6 +25,8 @@ The iSpeak user experience begins with a Login/Signup screen where users can aut
 
 ---
 
-## Golden Path
+## App navigation flow
 
-Login → Onboarding (first time) → Home → Workout Session → Summary → Home![alt](url)
+<img width="1039" height="630" alt="Image" src="https://github.com/user-attachments/assets/f080b064-b9fc-4930-9e0a-31b1223b8124" />
+
+<img width="860" height="616" alt="Image" src="https://github.com/user-attachments/assets/a9141757-1a98-45b9-9eac-c01db0a30451" />
