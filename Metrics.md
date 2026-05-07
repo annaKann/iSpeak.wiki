@@ -33,14 +33,39 @@ How many new users start using the app.
 
 - **Net Promotor Score (NPS):** How likely or users are to recommend the app to other people, measured on a scale of 1-10.
 
-- **Number of Registered Users:** 
+- **Number of Registered Users:** How many users are registered on the app.
 
 ### Metrics Collection:
 
-- **Net Promotor Score (NPS):**
+- **Net Promotor Score (NPS):** Collected through a survey after users sign in a certain number of times, asking them to rate their likelihood of recommending the app to their friends and family on a scale of 0 to 10. The score is calculated by subtracting the percentage of detractors from the percentage of promoters.
 
-- **Number of Registered Users:** 
+- **Number of Registered Users:** Collected in Firebase through looking at the previously created "users" collection.
 
+## Retention
+How many users keep coming back to the app over time 
+
+### Key Metrics: 
+
+- **Average Streak:** How many times users log a workout on average.
+
+- **Time from Last Login:** The time elapsed since a user's last login, helping to track user engagement frequency.
+
+### Metrics Collection:
+
+- **Average Streak:** Collected through a "total Workouts" field in the goals and users collection in Firebase.
+
+- **Time from Last Login:** Measured through Firebase in the users collection
+
+## Task Success
+Measures how well users are able to complete tasks and achieve their goals.
+
+### Key Metrics:
+
+- **Goal completion:** The amount of goals each user have met via completing workouts.
+
+### Metrics Collection:
+
+- **Goal completion:** Collected in Firebase.
 
 
 
