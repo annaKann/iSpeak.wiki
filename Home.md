@@ -48,4 +48,5 @@ iSpeak is a mobile fitness app that uses AI to generate personalized motivationa
 
 ## Team
 
-**305Soft** — University of Rhode Island, CSC 305 Spring 2025
+**305Soft** — University of Rhode Island, CSC 305 Spring 2025 (Mustaan, Korinne, Anna, Daniel)
+<img width="785" height="344" alt="Image" src="https://github.com/user-attachments/assets/133c9733-3f3c-4450-a81a-fe7207c153d9" />
