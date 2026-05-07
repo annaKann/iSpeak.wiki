@@ -1,1 +1,51 @@
-Welcome to the iSpeak wiki!
+# iSpeak
+
+![iSpeak Logo](INSERT_LOGO_URL_HERE)
+
+**Your Choice. Your Voice.**
+
+AI-powered fitness motivation that delivers personalized encouragement in the voice of celebrities you admire.
+
+---
+
+## What is iSpeak?
+
+iSpeak is a mobile fitness app that uses AI to generate personalized motivational audio during workouts. Users select a celebrity voice persona, set personal goals, and receive real-time encouragement tailored to their fitness journey.
+
+---
+
+## Key Features
+
+- **Voice Selection** — Choose from celebrity voice personas
+- **Personalized Goals** — Set goals, target dates, and rewards
+- **AI Motivation** — Receive custom motivational messages powered by Gemini
+- **Voice Synthesis** — Hear encouragement in your chosen voice via ElevenLabs
+- **Progress Tracking** — Track streaks, workout history, and stats
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| Frontend | FlutterFlow |
+| Backend | Firebase (Auth + Firestore) |
+| AI Script | Gemini API |
+| Voice | ElevenLabs API |
+
+---
+
+## Wiki Pages
+
+- [Architecture](Architecture)
+- [UX Flow](UX-Flow)
+- [Database Schema](Database-Schema)
+- [API Documentation](API-Documentation)
+- [Backend Services](Backend-Services)
+- [Metrics](Metrics)
+
+---
+
+## Team
+
+**305Soft** — University of Rhode Island, CSC 305 Spring 2025
